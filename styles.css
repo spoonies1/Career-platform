@@ -1,0 +1,237 @@
+/*
+ * PROJECT: Career Growth & Productivity Platform
+ * AUTHOR: [Your Name Here]
+ * FILE: styles.css
+ * DESCRIPTION: Custom CSS refined to match the techniques and aesthetic of the previous project.
+ * VIBE: Clean, Professional, and Focus-Oriented.
+*/
+
+/* === 0. Global Reset & Base Styles === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f7f4; /* Light Background */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #24527a; /* Primary Navy Heading Color */
+    margin-bottom: 15px;
+}
+
+/* === 1. Navigation & Footer (Uses Flexbox & Box-Shadow) === */
+header {
+    background-color: #f0f7f4; 
+    padding: 0 20px;
+}
+
+.nav-bar {
+    background-color: #d0ebeb; /* Soft Teal Nav Background */
+    padding: 15px 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Adjusted for Brand and Links */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.brand a {
+    text-decoration: none;
+    color: #24527a;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #24527a;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    background-color: #b8e0d2;
+    color: #1a3f5d;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+    font-size: 0.9rem;
+    padding: 20px 0;
+}
+
+/* === 2. General Sections & Cards === */
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.07);
+}
+
+/* Base Card Styling (Used for Learning Hub resources) */
+.card, .story-card {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex; /* Ensures content aligns and buttons stick to bottom */
+    flex-direction: column;
+}
+
+.card:hover, .story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.meta { 
+    color: #666; 
+    font-size: 1rem; 
+    margin-bottom: 15px; 
+}
+
+/* === 3. Layouts: Grids (Flexbox-based) & Two-Column === */
+
+/* Learning Hub Resource Grid (Uses Flexbox wrap) */
+.resource-grid, .stories-grid {
+    display: flex;
+    gap: 25px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Fixed width for resource cards for uniform look */
+.card {
+    flex: 1 1 300px; 
+}
+
+/* Success Story Card Layout (Wider cards for stories) */
+.story-card {
+    flex: 1 1 45%; /* Ensures only 2 wide cards per row */
+    background-color: #f7fcfc;
+    border-left: 5px solid #6fcf97; /* Accent Green line */
+}
+
+/* Two-Column Layout (For Self-Assessment/Mindfulness Pages) */
+.content-wrapper { 
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.main-content { /* Main content area (e.g., Form/Video) */
+    flex: 2; /* Takes more space */
+    min-width: 60%;
+    max-width: 70%;
+}
+
+.sidebar { /* Sidebar (e.g., 'Why Track Growth?') */
+    flex: 1; /* Takes less space */
+    max-width: 35%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h3 {
+    color: #1abc9c; /* Teal/Mint color for sidebar heading */
+}
+
+/* === 4. Buttons (Primary and Secondary actions) === */
+.btn, button {
+    background-color: #6fcf97; /* Primary Accent Green */
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+    margin-top: auto; /* Pushes button to bottom of flex card */
+}
+
+.btn:hover, button:hover {
+    background-color: #57b27b;
+}
+
+.btn.secondary {
+    background-color: #24527a; /* Navy Blue Secondary Button */
+}
+
+.btn.secondary:hover {
+    background-color: #1a3f5d;
+}
+
+.btn.ghost {
+    background: transparent;
+    color: #24527a;
+    border: 1px solid #d0ebeb;
+    padding: 10px 20px;
+}
+
+.btn.ghost:hover {
+    background: #e0ebeb;
+}
+
+/* === 5. Responsiveness (Mobile View) === */
+@media (max-width: 900px) {
+    /* Stack Navigation */
+    .nav-bar {
+        flex-direction: column;
+    }
+    .nav-links {
+        justify-content: center;
+    }
+    
+    /* Stack Two-Column Layout */
+    .content-wrapper {
+        flex-direction: column;
+    }
+    .main-content, .sidebar {
+        min-width: 100%;
+        max-width: 100%;
+    }
+
+    /* Stack Grids */
+    .resource-grid, .stories-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card, .story-card {
+        width: 95%; /* Take almost full width of the container */
+        flex: auto;
+    }
+}

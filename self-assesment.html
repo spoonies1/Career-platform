@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Platform - Self-Assessment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="nav-bar">
+            <div class="brand"><a href="index.html">Career Growth</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="learning_hub.html">Learning Hub</a></li>
+                <li><a class="active" href="self-assesment.html">Assessment</a></li>
+                <li><a href="success_stories.html">Success Stories</a></li>
+                <li><a href="workshops.html">Workshops</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Productivity Self-Assessment</h2>
+            <p>Answer these questions to identify your strongest and weakest areas in work ethic and focus.</p>
+
+            <form action="#" method="POST">
+                
+                <section class="question-group">
+                    <h3>Time Management</h3>
+                    
+                    <label>1. How often do you set aside distraction-free time for your main tasks?</label>
+                    <div>
+                        <input type="radio" id="q1_always" name="time_management" value="3"> <label for="q1_always">Always</label><br>
+                        <input type="radio" id="q1_sometimes" name="time_management" value="2"> <label for="q1_sometimes">Sometimes</label><br>
+                        <input type="radio" id="q1_rarely" name="time_management" value="1"> <label for="q1_rarely">Rarely</label>
+                    </div>
+                </section>
+                
+                <section class="question-group">
+                    <h3>Prioritization</h3>
+                    
+                    <label>2. How clearly do you know the three most important things you need to achieve today?</label>
+                    <div>
+                        <input type="radio" id="q2_clear" name="prioritization" value="3"> <label for="q2_clear">Very Clear</label><br>
+                        <input type="radio" id="q2_somewhat" name="prioritization" value="2"> <label for="q2_somewhat">Somewhat Clear</label><br>
+                        <input type="radio" id="q2_unclear" name="prioritization" value="1"> <label for="q2_unclear">Unclear</label>
+                    </div>
+                </section>
+                
+                <section class="question-group">
+                    <h3>Focus & Distraction</h3>
+                    
+                    <label>3. How often do you check email or social media while working on a main task?</label>
+                    <div>
+                        <input type="radio" id="q3_frequently" name="focus" value="1"> <label for="q3_frequently">Frequently</label><br>
+                        <input type="radio" id="q3_occasionally" name="focus" value="2"> <label for="q3_occasionally">Occasionally</label><br>
+                        <input type="radio" id="q3_never" name="focus" value="3"> <label for="q3_never">Almost never</label>
+                    </div>
+                </section>
+
+                <button type="submit" class="btn">Calculate Results</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Career Growth Platform - Empowering Productivity</p>
+    </footer>
+
+</body>
+</html>
